@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KYC Face Recognition web app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Face Recognition App</h1>
+
+    <div class="container inputImage">
+        <div class="controls">
+            <form id="addPersonForm" class="controls">
+                <label for="Name">Enter Your Name</label>
+                <input type="text" id="personName" name="Name">
+                <label for="images">Enter your Image : </label>
+                <input type="file" id="personImage" name="images" accept="image/*">
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="controls">
+            <button id="startWebcam">Use Webcam</button>
+            <button id="stopWebcam" disabled>Stop Webcam</button>
+        </div>
+
+        <div class="video-wrapper">
+            <video id="webcam" autoplay muted></video>
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <div id="results">
+            <h2>Recognition Results:</h2>
+            <ul id="resultsList"></ul>
+        </div>
+    </div>
+
+    
+    <!-- <script defer src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.20.0/dist/tf.min.js"></script> -->
+    <script defer src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+    
+    <script defer src="scripts.js"></script>
+
+</body>
+
+</html>
